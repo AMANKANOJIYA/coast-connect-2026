@@ -1,26 +1,299 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --navy: #0B2545;
+  --navy-light: #13395E;
+  --navy-mid: #1B4D77;
+  --navy-soft: #236190;
+  --gold: #C9A227;
+  --gold-light: #D4B44A;
+  --gold-muted: #C9A22720;
+  --gold-glow: #C9A22740;
+  --bg: #FAFBFC;
+  --bg-alt: #F1F3F6;
+  --fg: #0F172A;
+  --fg-secondary: #475569;
+  --fg-muted: #64748B;
+  --border: #E2E8F0;
+  --border-light: #F1F5F9;
+  --card: #FFFFFF;
+  --white: #FFFFFF;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-navy: var(--navy);
+  --color-navy-light: var(--navy-light);
+  --color-navy-mid: var(--navy-mid);
+  --color-navy-soft: var(--navy-soft);
+  --color-gold: var(--gold);
+  --color-gold-light: var(--gold-light);
+  --color-gold-muted: var(--gold-muted);
+  --color-gold-glow: var(--gold-glow);
+  --color-bg: var(--bg);
+  --color-bg-alt: var(--bg-alt);
+  --color-fg: var(--fg);
+  --color-fg-secondary: var(--fg-secondary);
+  --color-fg-muted: var(--fg-muted);
+  --color-border: var(--border);
+  --color-border-light: var(--border-light);
+  --color-card: var(--card);
+  --font-sans: var(--font-inter);
+  --font-display: var(--font-fraunces);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-sans), system-ui, sans-serif;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-display {
+  font-family: var(--font-display), Georgia, serif;
+}
+
+.eyebrow {
+  font-variant: small-caps;
+  letter-spacing: 0.1em;
+  font-weight: 600;
+  font-size: 0.8125rem;
+  text-transform: lowercase;
+}
+
+/* ── Animated wave layers (translateX — works in Safari + all browsers) ── */
+
+@keyframes wave-scroll {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+.wave-scroll-slow {
+  animation: wave-scroll 12s linear infinite;
+}
+.wave-scroll-mid {
+  animation: wave-scroll 8s linear infinite;
+}
+.wave-scroll-fast {
+  animation: wave-scroll 6s linear infinite;
+}
+
+/* ── Animated boat ── */
+
+.boat-container {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 45%;
+  pointer-events: none;
+  z-index: 3;
+}
+
+.boat-icon {
+  position: absolute;
+  bottom: 32%;
+  width: 20vw;
+  height: auto;
+  max-width: 280px;
+  min-width: 120px;
+  animation: boat-sail 22s linear infinite, boat-bob 3.5s ease-in-out infinite;
+}
+
+@keyframes boat-sail {
+  0%   { left: -22%;  }
+  100% { left: 105%; }
+}
+
+@keyframes boat-bob {
+  0%, 100% { transform: translateY(0) rotate(-2deg); }
+  50%      { transform: translateY(-14px) rotate(2.5deg); }
+}
+
+/* Smaller boat on mobile */
+@media (max-width: 480px) {
+  .boat-icon {
+    width: 25vw;
+    min-width: 80px;
+  }
+}
+
+/* ── Floating particles ── */
+
+.particle {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+  animation: float-particle 12s ease-in-out infinite;
+}
+.particle-1 {
+  width: 6px; height: 6px; background: #0B2545;
+  top: 18%; left: 8%;
+  animation-delay: 0s; animation-duration: 10s; opacity: 0.18;
+}
+.particle-2 {
+  width: 8px; height: 8px; background: #1B6E7A;
+  top: 55%; left: 82%;
+  animation-delay: 2s; animation-duration: 14s; opacity: 0.14;
+}
+.particle-3 {
+  width: 5px; height: 5px; background: #C9A227;
+  top: 30%; left: 62%;
+  animation-delay: 4s; animation-duration: 11s; opacity: 0.2;
+}
+.particle-4 {
+  width: 7px; height: 7px; background: #13395E;
+  top: 70%; left: 22%;
+  animation-delay: 1s; animation-duration: 13s; opacity: 0.15;
+}
+.particle-5 {
+  width: 5px; height: 5px; background: #1B4D77;
+  top: 12%; left: 72%;
+  animation-delay: 3s; animation-duration: 9s; opacity: 0.16;
+}
+.particle-6 {
+  width: 4px; height: 4px; background: #C9A227;
+  top: 45%; left: 38%;
+  animation-delay: 5s; animation-duration: 12s; opacity: 0.18;
+}
+.particle-7 {
+  width: 6px; height: 6px; background: #236190;
+  top: 25%; left: 48%;
+  animation-delay: 6s; animation-duration: 11s; opacity: 0.12;
+}
+.particle-8 {
+  width: 4px; height: 4px; background: #1B6E7A;
+  top: 65%; left: 55%;
+  animation-delay: 3.5s; animation-duration: 10s; opacity: 0.14;
+}
+
+@keyframes float-particle {
+  0%, 100% { transform: translate(0, 0) scale(1); opacity: 0; }
+  8%  { opacity: 0.15; }
+  50% { transform: translate(40px, -50px) scale(1.6); opacity: 0.25; }
+  92% { opacity: 0.12; }
+}
+
+/* ── Blue section accents ── */
+
+.section-blue-tint {
+  background: linear-gradient(180deg, #F0F5FA 0%, var(--bg) 100%);
+}
+
+.section-blue-deep {
+  background: linear-gradient(180deg, #EBF1F8 0%, #F4F7FA 50%, var(--bg) 100%);
+}
+
+/* ── Marquee for partner logos ── */
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee 35s linear infinite;
+}
+
+.marquee-track:hover {
+  animation-play-state: paused;
+}
+
+/* ── Shimmer effect for outcomes ── */
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.shimmer-border {
+  background: linear-gradient(
+    90deg,
+    var(--border) 0%,
+    var(--gold) 50%,
+    var(--border) 100%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 4s ease-in-out infinite;
+}
+
+/* ── Glass panel ── */
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 2px solid rgba(255, 255, 255, 0.5);
+  box-shadow:
+    0 8px 32px rgba(11, 37, 69, 0.1),
+    0 0 0 1px rgba(201, 162, 39, 0.12);
+}
+
+/* ── Card hover lift ── */
+
+.card-hover {
+  transition: transform 200ms ease-out, box-shadow 200ms ease-out;
+}
+.card-hover:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(11, 37, 69, 0.08);
+}
+
+/* ── Print ── */
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    font-size: 11pt;
+    line-height: 1.4;
+    color: #000;
+    background: #fff;
+  }
+  .print-break {
+    page-break-before: always;
+  }
+  section {
+    page-break-inside: avoid;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .wave-scroll-slow,
+  .wave-scroll-mid,
+  .wave-scroll-fast,
+  .particle {
+    animation: none;
+  }
+  .particle {
+    display: none;
+  }
+  .boat-icon {
+    animation: none;
+    left: 50%;
+  }
+  .marquee-track {
+    animation: none;
+  }
+  .shimmer-border {
+    animation: none;
+  }
 }
