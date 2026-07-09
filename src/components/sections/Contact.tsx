@@ -112,9 +112,6 @@ export default function Contact() {
 
               {/* Coordinators */}
               <div className="rounded-xl border border-border bg-white p-6">
-                <h3 className="text-sm font-semibold uppercase tracking-wider text-fg-muted">
-                  Coordinators
-                </h3>
                 <div className="mt-4 space-y-5">
                   {WORKSHOP_COORDINATORS.coordinators.map((c) => (
                     <div key={c.name} className="flex gap-4">
@@ -129,9 +126,7 @@ export default function Contact() {
                         <p className="text-sm font-semibold text-navy">
                           {c.name}
                         </p>
-                        <p className="text-xs text-fg-muted">
-                          {c.institution}
-                        </p>
+                        <p className="text-xs text-fg-muted">{c.institution}</p>
                         {c.email && (
                           <a
                             href={`mailto:${c.email}`}

@@ -37,7 +37,7 @@ export default function Hero() {
               <div className="mb-6 flex items-center gap-4 sm:gap-5">
                 <img
                   src="/logo-gmb.jpg"
-                  alt="Directorate General of Shipping"
+                  alt="Directorate General of Maritime Administration (DGMA)"
                   className="h-14 w-auto rounded-md object-contain sm:h-16 lg:h-20"
                 />
                 <span

@@ -41,7 +41,7 @@ export default function Header() {
             Coast Connect 2026
           </span>
           <span className="text-[0.65rem] font-medium tracking-wide text-fg-muted uppercase">
-            GMU &times; DGS
+            GMU &times; DGMA
           </span>
         </Link>
 

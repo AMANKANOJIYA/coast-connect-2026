@@ -5,8 +5,8 @@ import { FadeIn, ScaleIn } from "@/components/motion";
 import { WORKSHOP, PARTNERS } from "@/content/workshop";
 
 const LEAD_ORG_LOGOS: Record<number, string> = {
-  0: "/logo-gmu.png",
-  1: "/logo-india-emblem.svg",
+  0: "/logo-gmb.jpg",
+  1: "/logo-gmu.png",
 };
 
 function PartnerLogo({
@@ -103,24 +103,20 @@ export default function Partners() {
                     <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-xl bg-white border border-border-light overflow-hidden transition-transform duration-200 group-hover:scale-105">
                       <img
                         src={LEAD_ORG_LOGOS[i]}
-                        alt={i === 0 ? "GMU logo" : "DGS logo"}
+                        alt={i === 0 ? "GMU logo" : "DGMA logo"}
                         className="h-full w-full object-contain p-1"
                       />
                     </div>
                   ) : (
                     <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-xl bg-navy transition-transform duration-200 group-hover:scale-105">
                       <span className="text-sm font-extrabold tracking-wide text-white">
-                        {i === 0 ? "GMU" : "DGS"}
+                        {i === 0 ? "GMU" : "DGMA"}
                       </span>
                     </div>
                   )}
                   <div>
                     <p className="text-base font-semibold text-navy">{org}</p>
-                    {org.includes("GMU") && (
-                      <p className="mt-0.5 text-sm text-fg-muted">
-                        Patron — {WORKSHOP.patron}
-                      </p>
-                    )}
+                    {org.includes("GMU")}
                   </div>
                 </div>
               ))}
@@ -149,7 +145,7 @@ export default function Partners() {
                         <p className="text-base font-semibold text-navy leading-snug">
                           {partner.name}
                         </p>
-                        </div>
+                      </div>
                       <div className="mt-2">
                         <p className="text-sm text-fg-muted italic">
                           Speaker: TBD

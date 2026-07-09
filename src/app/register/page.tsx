@@ -2,7 +2,16 @@
 
 import React, { useState } from "react";
 import Link from "next/link";
-import { ArrowLeft, User, Building2, BedDouble, IndianRupee, Check, Loader2, CircleCheck } from "lucide-react";
+import {
+  ArrowLeft,
+  User,
+  Building2,
+  BedDouble,
+  IndianRupee,
+  Check,
+  Loader2,
+  CircleCheck,
+} from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { FadeIn } from "@/components/motion";
 import { WORKSHOP } from "@/content/workshop";
@@ -54,8 +63,7 @@ export default function RegisterPage() {
   const priceReady =
     category === "student" || (category === "industry" && needsStay !== null);
 
-  const formComplete =
-    form.name.trim() && form.email.trim() && priceReady;
+  const formComplete = form.name.trim() && form.email.trim() && priceReady;
 
   function handleChange(e: React.ChangeEvent<HTMLInputElement>) {
     setForm((prev) => ({ ...prev, [e.target.name]: e.target.value }));
@@ -73,11 +81,16 @@ export default function RegisterPage() {
               Registration Successful!
             </h1>
             <p className="mt-3 text-base text-fg-secondary">
-              Thank you, <span className="font-semibold text-navy">{form.name}</span>. Your registration for{" "}
-              <span className="font-semibold">Coast Connect Workshop 2026</span> has been recorded.
+              Thank you,{" "}
+              <span className="font-semibold text-navy">{form.name}</span>. Your
+              registration for{" "}
+              <span className="font-semibold">Coast Connect Workshop 2026</span>{" "}
+              has been recorded.
             </p>
             <div className="mt-8 rounded-2xl border-2 border-navy/10 bg-white p-6 text-left">
-              <h2 className="font-display text-lg font-bold text-navy">Your Details</h2>
+              <h2 className="font-display text-lg font-bold text-navy">
+                Your Details
+              </h2>
               <div className="mt-4 space-y-2 text-sm">
                 <div className="flex justify-between">
                   <span className="text-fg-secondary">Name</span>
@@ -90,7 +103,9 @@ export default function RegisterPage() {
                 <div className="flex justify-between">
                   <span className="text-fg-secondary">Category</span>
                   <span className="font-medium text-navy">
-                    {category === "industry" ? "Industry Professional" : "Student"}
+                    {category === "industry"
+                      ? "Industry Professional"
+                      : "Student"}
                   </span>
                 </div>
                 {category === "industry" && (
@@ -103,13 +118,16 @@ export default function RegisterPage() {
                 )}
                 <div className="my-3 h-px bg-border" />
                 <div className="flex items-center justify-between">
-                  <span className="text-base font-semibold text-navy">Amount</span>
+                  <span className="text-base font-semibold text-navy">
+                    Amount
+                  </span>
                   {price !== null && <PriceTag amount={price} />}
                 </div>
               </div>
             </div>
             <p className="mt-6 text-sm text-fg-muted">
-              Payment link will be shared with you shortly via email. For queries, contact{" "}
+              Payment link will be shared with you shortly via email. For
+              queries, contact{" "}
               <a
                 href={`mailto:${WORKSHOP.contactEmail}`}
                 className="text-navy underline underline-offset-2"
@@ -416,7 +434,9 @@ export default function RegisterPage() {
                   <div className="flex justify-between">
                     <span className="text-fg-secondary">Category</span>
                     <span className="font-medium text-navy capitalize">
-                      {category === "industry" ? "Industry Professional" : "Student"}
+                      {category === "industry"
+                        ? "Industry Professional"
+                        : "Student"}
                     </span>
                   </div>
                   {category === "industry" && (
@@ -470,7 +490,7 @@ export default function RegisterPage() {
                       setSubmitted(true);
                     } catch {
                       alert(
-                        "Something went wrong. Please try again or contact workshop@gmu.ac.in"
+                        "Something went wrong. Please try again or contact chandrakant.upadhyay@gmu.edu.in",
                       );
                     } finally {
                       setSubmitting(false);

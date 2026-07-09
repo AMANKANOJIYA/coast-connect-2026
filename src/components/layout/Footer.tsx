@@ -67,7 +67,7 @@ export default function Footer() {
         <div className="mt-10 border-t border-white/10 pt-6 text-center text-xs text-white/50">
           <p>
             &copy; 2026 Gujarat Maritime University. Organized in association
-            with the Directorate General of Shipping, Ministry of Ports,
+            with the Directorate General of Maritime Administration (DGMA), Ministry of Ports,
             Shipping &amp; Waterways, Government of India.
           </p>
         </div>

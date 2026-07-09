@@ -19,12 +19,12 @@ const fraunces = Fraunces({
 export const metadata: Metadata = {
   title: "Coast Connect Workshop 2026 — Coastal Shipping Act, 2025",
   description:
-    "National Workshop on the Coastal Shipping Act, 2025. 22–23 August 2026 at Gujarat Maritime University, Gandhinagar. Organized by GMU and the Directorate General of Shipping.",
+    "National Workshop on the Coastal Shipping Act, 2025. 22–23 August 2026 at Gujarat Maritime University, Gandhinagar. Organized by GMU and the Directorate General of Maritime Administration (DGMA).",
   keywords: [
     "Coastal Shipping Act 2025",
     "Coast Connect",
     "Gujarat Maritime University",
-    "DG Shipping",
+    "DGMA",
     "maritime workshop",
     "India coastal shipping",
     "blue economy",

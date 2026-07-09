@@ -17,11 +17,11 @@ export const WORKSHOP = {
   venue: "Gujarat Maritime University, Gandhinagar, Gujarat",
   venueShort: "GMU, Gandhinagar",
   registrationUrl: "/register",
-  contactEmail: "workshop@gmu.ac.in",
+  contactEmail: "chandrakant.upadhyay@gmu.edu.in",
   mapEmbedUrl:"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6448.492288630587!2d72.6607858!3d23.1528352!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395e81cd6725f58b%3A0x355172bb55efb4fd!2sGujarat%20Maritime%20University!5e1!3m2!1sen!2sin!4v1779988032617!5m2!1sen!2sin",
    leadOrganizations: [
     "Gujarat Maritime University (GMU), Gandhinagar, Gujarat",
-    "Directorate General of Shipping (DGS), Ministry of Ports, Shipping & Waterways, Govt. of India",
+    "Directorate General of Maritime Administration (DGMA)",
   ],
   patron: "Prof. (Dr.) S. Shanthakumar",
 } as const;
@@ -173,9 +173,9 @@ export const SCHEDULE_DAY1: DaySchedule = {
       title:
         "Inaugural Ceremony & Keynote: Coastal Shipping Act 2025 — A Paradigm Shift in Domestic Maritime Policy",
       description:
-        "Lamp lighting. Welcome address by GMU Vice-Chancellor Prof. (Dr.) S. Shanthakumar. Keynote by senior DG Shipping representative. Context-setting: India's coastline has been revised to 11,098.81 km, it has 13 major ports, and there is an opportunity to shift 15–20% of surface freight to sea.",
+        "Lamp lighting. Welcome address by GMU Vice-Chancellor Prof. (Dr.) S. Shanthakumar. Keynote by senior DGMA representative. Context-setting: India's coastline has been revised to 11,098.81 km, it has 13 major ports, and there is an opportunity to shift 15–20% of surface freight to sea.",
       speakers:
-        "GMU Vice-Chancellor | DG Shipping (Guest of Honour) | Gujarat Maritime Board",
+        "GMU Vice-Chancellor | DGMA (Guest of Honour) | Gujarat Maritime Board",
     },
     {
       time: "10:30 – 11:45",
@@ -185,7 +185,7 @@ export const SCHEDULE_DAY1: DaySchedule = {
         "Session 1: Decoding the Coastal Shipping Act 2025 — Provisions, Repeals & Compliance Architecture",
       description:
         "Clause-by-clause walkthrough: vessel classification, cabotage provisions, licensing hierarchy, coastal zone definitions, and repeal of earlier ordinances. Focus on enforcement mechanisms, penalties, and transitional provisions.",
-      speakers: "DG Shipping | GMU",
+      speakers: "DGMA | GMU",
     },
     {
       time: "11:45 – 12:00",
@@ -338,7 +338,7 @@ export const SCHEDULE_DAY2: DaySchedule = {
       title:
         "Session 9: Working Group Presentations & Integrated Policy Brief Discussion",
       description:
-        "Each working group presents its 5-point recommendations. Plenary consolidates into a joint policy brief to be submitted to MoPSW, DG Shipping, and Ministry of Fisheries.",
+        "Each working group presents its 5-point recommendations. Plenary consolidates into a joint policy brief to be submitted to MoPSW, DGMA, and Ministry of Fisheries.",
       speakers: "",
     },
     {
@@ -355,7 +355,7 @@ export const SCHEDULE_DAY2: DaySchedule = {
       description:
         "Formal adoption of the Workshop Policy Brief. Certificate distribution. Vote of thanks. Formal close.",
       speakers:
-        "GMU Vice-Chancellor | DG Shipping Representative | All Partner Institution Heads",
+        "GMU Vice-Chancellor | DGMA Representative | All Partner Institution Heads",
     },
   ],
 };
@@ -571,7 +571,7 @@ export const PROGRAMME_COORDINATORS: Coordinator[] = [
   {
     name: "Shri Ravi Kumar Moka",
     title:
-      "Deputy Director General of Shipping (Tech.) — Coastal Shipping Branch",
+      "Deputy Director General of Maritime Administration (Tech.) — Coastal Shipping Branch",
     email: "ravi.k43@gov.in",
     phone: "+91 7358612893",
     initials: "RM",
@@ -604,7 +604,7 @@ export const WORKSHOP_COORDINATORS = {
   organizingCommittee: [
     {
       name: "Miss Arundhati",
-      role: "Legal Consultant — DG Shipping",
+      role: "Legal Consultant — DGMA",
       initials: "AR",
       photoUrl: "/arundhati-dgs.jpg",
       gradientFrom: "#0B2545",
@@ -658,7 +658,7 @@ export const WORKSHOP_COORDINATORS = {
 
 export const PARTNER_LOGOS_ROW = [
   "GMU",
-  "DGS",
+  "DGMA",
   "CIFNET",
   "BOBP-IGO",
   "NIT Calicut",

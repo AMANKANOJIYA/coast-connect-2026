@@ -12,7 +12,7 @@ const PATRONS = [
     logoUrl: "/logo-gmu.png",
   },
   {
-    org: "Directorate General of Shipping (DGS), Ministry of Ports, Shipping & Waterways, Govt. of India",
+    org: "Directorate General of Maritime Administration (DGMA)",
     role: "Chief Patron",
     name: "Shri Shyam Jagannathan, IAS",
     photoUrl: "/ias.jpeg",
