@@ -362,6 +362,15 @@ export const SCHEDULE_DAY2: DaySchedule = {
 
 export const PARTNERS: Partner[] = [
   {
+    name: "Indian Register of Shipping",
+    shortName: "IRS",
+    representative: "Amit Bhatnagar, Head IRCLASS Academy, Indian Register of Shipping",
+    confirmed: true,
+    color: "#0B2545",
+    logoUrl: "/irs.jpeg",
+    photoUrl: "/irs.jpeg",
+  },
+  {
     name: "Deendayal Port Authority",
     shortName: "DPA",
     representative: "Shri Sushil Kumar Singh, IRSME, Chairman DPA & Chairman IPA",
@@ -600,6 +609,42 @@ export const WORKSHOP_COORDINATORS = {
       gradientFrom: "#1B4D77",
       gradientTo: "#236190",
     },
+      {
+    name: "Jai Kumar",
+    title: "Senior Consultant — Coastal Branch, DGMA, Deloitte India",
+    email: "jkumar9@deloitte.com",
+    initials: "JK",
+    gradientFrom: "#1B4D77",
+    gradientTo: "#1B6E7A",
+    photoUrl: "/jai.png",
+  },
+  {
+    name: "Ayesha Barudwale",
+    title: "Consultant — Coastal Branch, DGMA, Deloitte India",
+    email: "aybarudwale.ext@deloitte.com",
+    initials: "AB",
+    gradientFrom: "#0B2545",
+    gradientTo: "#13395E",
+    photoUrl: "/ayesha.png",
+  },
+  {
+    name: "Aneena Rose Innocent",
+    title: "Consultant — Coastal Branch, DGMA, EY",
+    email: "aneena.innocent@in.ey.com",
+    initials: "AI",
+    gradientFrom: "#13395E",
+    gradientTo: "#1B4D77",
+    photoUrl: "/aneena.png",
+  },
+  {
+    name: "Akshay S",
+    title: "Consultant — Naval Architecture, DGMA, EY",
+    email: "akshay.s4@ey.com",
+    initials: "AS",
+    gradientFrom: "#1B4D77",
+    gradientTo: "#236190",
+    photoUrl: "/akshay.png",
+  },
   ],
   organizingCommittee: [
     {
@@ -618,6 +663,14 @@ export const WORKSHOP_COORDINATORS = {
       gradientFrom: "#13395E",
       gradientTo: "#1B4D77",
     },
+    {
+      name: "Miss Meenakshi Priya",
+      role: "TRA — GMU",
+      initials: "NI",
+      photoUrl: "/meenakshi.jpeg",
+      gradientFrom: "#13395E",
+      gradientTo: "#1B4D77",
+    },
   ],
   studentVolunteers: [
     {
@@ -626,7 +679,7 @@ export const WORKSHOP_COORDINATORS = {
       initials: "RC",
       role: "MBA Maritime Management",
       email: "rajat25smm03026@gmu.edu.in",
-      phone: "+91 9876543210",
+      phone: "+91 6353646965",
       photoUrl: "/rajat-chouhan.jpeg",
       gradientFrom: "#0B2545",
       gradientTo: "#1B4D77",

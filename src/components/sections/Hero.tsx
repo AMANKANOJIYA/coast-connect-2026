@@ -40,23 +40,11 @@ export default function Hero() {
                   alt="Directorate General of Maritime Administration (DGMA)"
                   className="h-14 w-auto rounded-md object-contain sm:h-16 lg:h-20"
                 />
-                <span
-                  className="text-lg font-bold text-navy/30 select-none"
-                  aria-hidden="true"
-                >
-                  &times;
-                </span>
                 <img
                   src="/logo-india-emblem.svg"
                   alt="National Emblem of India"
                   className="h-14 w-auto object-contain sm:h-16 lg:h-20"
                 />
-                <span
-                  className="text-lg font-bold text-navy/30 select-none"
-                  aria-hidden="true"
-                >
-                  &times;
-                </span>
                 <img
                   src="/logo-gmu.png"
                   alt="Gujarat Maritime University"
@@ -118,7 +106,10 @@ export default function Hero() {
               <h2 className="sr-only">Event details</h2>
               <dl className="divide-y divide-navy/10">
                 {INFO_ITEMS.map((item) => (
-                  <div key={item.label} className="flex gap-5 py-5 first:pt-0 last:pb-0">
+                  <div
+                    key={item.label}
+                    className="flex gap-5 py-5 first:pt-0 last:pb-0"
+                  >
                     <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-navy/10 to-[#1B6E7A]/10">
                       <item.icon className="h-6 w-6 text-navy" />
                     </div>
