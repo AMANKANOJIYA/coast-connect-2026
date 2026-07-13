@@ -290,12 +290,15 @@ export default function RegisterPage() {
                       Corporate, Government, or Organization delegate
                     </p>
                   </div>
-                  <p className="text-sm font-medium text-fg-secondary">
-                    Starting from{" "}
-                    <span className="text-navy font-bold">
-                      ₹{PRICING.industry_no_stay.toLocaleString("en-IN")}
-                    </span>
-                  </p>
+                  <div className="text-center">
+                    <p className="text-sm font-medium text-fg-secondary">
+                      Starting from{" "}
+                      <span className="text-navy font-bold">
+                        ₹{PRICING.industry_no_stay.toLocaleString("en-IN")}
+                      </span>
+                    </p>
+                    <p className="text-xs text-fg-muted">Inclusive of GST</p>
+                  </div>
                 </button>
 
                 {/* Student */}
@@ -331,11 +334,14 @@ export default function RegisterPage() {
                       Full-time students with valid ID
                     </p>
                   </div>
-                  <p className="text-sm font-medium text-fg-secondary">
-                    <span className="text-navy font-bold">
-                      ₹{PRICING.student.toLocaleString("en-IN")}
-                    </span>
-                  </p>
+                  <div className="text-center">
+                    <p className="text-sm font-medium text-fg-secondary">
+                      <span className="text-navy font-bold">
+                        ₹{PRICING.student.toLocaleString("en-IN")}
+                      </span>
+                    </p>
+                    <p className="text-xs text-fg-muted">Inclusive of GST</p>
+                  </div>
                 </button>
               </div>
             </div>
@@ -384,6 +390,7 @@ export default function RegisterPage() {
                       </p>
                     </div>
                     <PriceTag amount={PRICING.industry_stay} />
+                    <p className="text-xs text-fg-muted">Inclusive of GST</p>
                   </button>
 
                   {/* Without Stay */}
@@ -419,6 +426,7 @@ export default function RegisterPage() {
                       </p>
                     </div>
                     <PriceTag amount={PRICING.industry_no_stay} />
+                    <p className="text-xs text-fg-muted">Inclusive of GST</p>
                   </button>
                 </div>
               </div>
