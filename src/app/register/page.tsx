@@ -11,6 +11,10 @@ import {
   Check,
   Loader2,
   CircleCheck,
+  ExternalLink,
+  Clock,
+  Camera,
+  Mail,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { FadeIn } from "@/components/motion";
@@ -26,6 +30,9 @@ const PRICING = {
 
 const GOOGLE_SCRIPT_URL =
   "https://script.google.com/macros/s/AKfycbzoEUnW2sbnNSk3eDPXh73qV8xLvJZxv_9NpGhxb1sgs5hVpU7-eUqcq4UdxkdJoZey8Q/exec";
+
+const PAYMENT_URL =
+  "https://gmu.servergi.com:8071/SIMWEBGmu/Utilities/opendataform";
 
 function PriceTag({ amount }: { amount: number }) {
   return (
@@ -74,19 +81,19 @@ export default function RegisterPage() {
       <section className="bg-bg py-20 sm:py-28">
         <div className="mx-auto max-w-xl px-4 sm:px-6 lg:px-8 text-center">
           <FadeIn>
-            <div className="mx-auto flex h-20 w-20 items-center justify-center rounded-full bg-green-50 ring-4 ring-green-100">
-              <CircleCheck className="h-10 w-10 text-green-600" />
+            <div className="mx-auto flex h-20 w-20 items-center justify-center rounded-full bg-amber-50 ring-4 ring-amber-100">
+              <Clock className="h-10 w-10 text-amber-600" />
             </div>
             <h1 className="mt-6 font-display text-3xl font-bold text-navy">
-              Registration Successful!
+              Almost There!
             </h1>
             <p className="mt-3 text-base text-fg-secondary">
               Thank you,{" "}
               <span className="font-semibold text-navy">{form.name}</span>. Your
-              registration for{" "}
-              <span className="font-semibold">Coast Connect Workshop 2026</span>{" "}
-              has been recorded.
+              registration has been recorded. Please complete the payment to
+              confirm your spot.
             </p>
+
             <div className="mt-8 rounded-2xl border-2 border-navy/10 bg-white p-6 text-left">
               <h2 className="font-display text-lg font-bold text-navy">
                 Your Details
@@ -123,18 +130,86 @@ export default function RegisterPage() {
                   </span>
                   {price !== null && <PriceTag amount={price} />}
                 </div>
+                <p className="text-xs text-fg-muted text-right">
+                  Inclusive of GST
+                </p>
               </div>
             </div>
-            <p className="mt-6 text-sm text-fg-muted">
-              Payment link will be shared with you shortly via email. For
-              queries, contact{" "}
+
+            <div className="mt-6 rounded-2xl border-2 border-amber-200 bg-amber-50 p-6 text-left">
+              <h2 className="font-display text-lg font-bold text-navy">
+                Complete Your Payment
+              </h2>
+              <div className="mt-4 space-y-4">
+                <div className="flex gap-3">
+                  <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-navy text-white text-sm font-bold">
+                    1
+                  </div>
+                  <div>
+                    <p className="text-sm font-semibold text-navy">
+                      Make the payment
+                    </p>
+                    <p className="text-sm text-fg-secondary">
+                      The payment page should have opened in a new tab. If not,
+                      click the button below.
+                    </p>
+                  </div>
+                </div>
+                <div className="flex gap-3">
+                  <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-navy text-white text-sm font-bold">
+                    2
+                  </div>
+                  <div>
+                    <p className="text-sm font-semibold text-navy flex items-center gap-1.5">
+                      <Camera className="h-4 w-4" />
+                      Take a screenshot of the payment confirmation
+                    </p>
+                  </div>
+                </div>
+                <div className="flex gap-3">
+                  <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-navy text-white text-sm font-bold">
+                    3
+                  </div>
+                  <div>
+                    <p className="text-sm font-semibold text-navy flex items-center gap-1.5">
+                      <Mail className="h-4 w-4" />
+                      Email the screenshot
+                    </p>
+                    <p className="text-sm text-fg-secondary">
+                      Send it to{" "}
+                      <a
+                        href={`mailto:chandrakant.upadhyay@gmu.edu.in?subject=Payment Confirmation — Coast Connect 2026 — ${form.name}`}
+                        className="text-navy font-medium underline underline-offset-2"
+                      >
+                        chandrakant.upadhyay@gmu.edu.in
+                      </a>{" "}
+                      with your name and registration details.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
               <a
-                href={`mailto:${WORKSHOP.contactEmail}`}
-                className="text-navy underline underline-offset-2"
+                href={PAYMENT_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-5 flex w-full items-center justify-center gap-2 rounded-xl bg-navy px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-navy/90"
               >
-                {WORKSHOP.contactEmail}
+                Open Payment Page
+                <ExternalLink className="h-4 w-4" />
               </a>
-            </p>
+            </div>
+
+            <div className="mt-6 rounded-xl bg-navy/5 px-5 py-4 text-sm text-fg-secondary">
+              <p>
+                <span className="font-semibold text-navy">
+                  Registration is pending
+                </span>{" "}
+                — you will receive a confirmation email within 24 hours once your
+                payment is verified.
+              </p>
+            </div>
+
             <Link
               href="/"
               className="mt-6 inline-flex items-center gap-1.5 text-sm font-medium text-navy hover:text-navy/70 transition-colors"
@@ -491,10 +566,12 @@ export default function RegisterPage() {
                             : "Student",
                         accommodation,
                         amount: String(price),
+                        status: "Payment Pending",
                       });
                       await fetch(`${GOOGLE_SCRIPT_URL}?${params}`, {
                         mode: "no-cors",
                       });
+                      window.open(PAYMENT_URL, "_blank");
                       setSubmitted(true);
                     } catch {
                       alert(
