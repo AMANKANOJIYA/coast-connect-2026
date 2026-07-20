@@ -178,10 +178,10 @@ export default function RegisterPage() {
                     <p className="text-sm text-fg-secondary">
                       Send it to{" "}
                       <a
-                        href={`mailto:chandrakant.upadhyay@gmu.edu.in?subject=Payment Confirmation — Coast Connect 2026 — ${form.name}`}
+                        href={`mailto:cml@gmu.edu.in?subject=Payment Confirmation — Coast Connect 2026 — ${form.name}`}
                         className="text-navy font-medium underline underline-offset-2"
                       >
-                        chandrakant.upadhyay@gmu.edu.in
+                        cml@gmu.edu.in
                       </a>{" "}
                       with your name and registration details.
                     </p>
@@ -205,8 +205,8 @@ export default function RegisterPage() {
                 <span className="font-semibold text-navy">
                   Registration is pending
                 </span>{" "}
-                — you will receive a confirmation email within 24 hours once your
-                payment is verified.
+                — you will receive a confirmation email within 24 hours once
+                your payment is verified.
               </p>
             </div>
 
@@ -575,7 +575,7 @@ export default function RegisterPage() {
                       setSubmitted(true);
                     } catch {
                       alert(
-                        "Something went wrong. Please try again or contact chandrakant.upadhyay@gmu.edu.in",
+                        "Something went wrong. Please try again or contact cml@gmu.edu.in",
                       );
                     } finally {
                       setSubmitting(false);
