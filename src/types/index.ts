@@ -46,6 +46,17 @@ export interface Partner {
   photoUrl?: string;
 }
 
+export interface Speaker {
+  name: string;
+  designation: string;
+  organization: string;
+  organizationLogo?: string;
+  track: string;
+  email?: string;
+  photoUrl?: string;
+  visible: boolean;
+}
+
 export interface Stakeholder {
   group: string;
   icon: string;

@@ -3,6 +3,7 @@ import type {
   Track,
   DaySchedule,
   Partner,
+  Speaker,
   Stakeholder,
   Coordinator,
   Outcome,
@@ -473,6 +474,39 @@ export const PARTNERS: Partner[] = [
     color: "#1B4D77",
     logoUrl: "/logo-insa.png",
     photoUrl: "/insa-anil-devli.png",
+  },
+];
+
+export const SPEAKERS: Speaker[] = [
+  {
+    name: "Mr. Vishal Gupta",
+    designation: "Executive Director, Transportation and Logistics",
+    organization: "Deloitte India LLP",
+    organizationLogo: "/logo-deloite.jpeg",
+    track: "Track A — Management",
+    email: "vishalgupta@deloitte.com",
+    photoUrl: "/deloitte-vishal-gupta.jpeg",
+    visible: true,
+  },
+  {
+    name: "Mr. Ravi Kumar Moka",
+    designation: "Ship Surveyor-cum-Deputy Director General (Tech.) (Coastal)",
+    organization: "Directorate General of Maritime Administration",
+    organizationLogo: "/logo-gmb.jpg",
+    track: "Track B — Legal",
+    email: "ravi.k43@gov.in",
+    photoUrl: "/dgs-ravi-kumar-moka.png",
+    visible: true,
+  },
+  {
+    name: "Mr. Santosh Pathak",
+    designation: "Partner, Digital Services",
+    organization: "Deloitte India LLP",
+    organizationLogo: "/logo-deloite.jpeg",
+    track: "Track C — Technology",
+    email: "santoshpathak@deloitte.com",
+    photoUrl: "/deloitte-santosh-pathak.jpeg",
+    visible: true,
   },
 ];
 

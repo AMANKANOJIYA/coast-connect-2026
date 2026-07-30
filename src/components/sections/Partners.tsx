@@ -2,7 +2,7 @@
 
 import React from "react";
 import { FadeIn, ScaleIn } from "@/components/motion";
-import { WORKSHOP, PARTNERS } from "@/content/workshop";
+import { WORKSHOP, PARTNERS, SPEAKERS } from "@/content/workshop";
 
 const LEAD_ORG_LOGOS: Record<number, string> = {
   0: "/logo-gmb.jpg",
@@ -124,34 +124,85 @@ export default function Partners() {
           </div>
         </FadeIn>
 
-        {/* Speakers Invited */}
+        {/* Speakers */}
         <FadeIn delay={0.15}>
           <div className="mt-12">
             <h3 className="font-display text-xl font-bold text-navy sm:text-2xl">
-              Speakers Invited
+              Speakers
             </h3>
-            <div className="mt-5 grid gap-4 sm:grid-cols-2">
+            <div className="mt-5 grid gap-5 sm:grid-cols-3">
+              {SPEAKERS.filter((s) => s.visible).map((speaker, i) => (
+                <ScaleIn key={speaker.name} delay={i * 0.06}>
+                  <div className="group flex flex-col items-center rounded-2xl border border-border bg-white p-6 card-hover h-full text-center">
+                    {speaker.photoUrl ? (
+                      <img
+                        src={speaker.photoUrl}
+                        alt={speaker.name}
+                        className="h-24 w-24 rounded-full object-cover ring-4 ring-navy/10 shadow-md"
+                      />
+                    ) : (
+                      <div className="flex h-24 w-24 items-center justify-center rounded-full bg-gradient-to-br from-navy to-navy-mid ring-4 ring-navy/10 shadow-md">
+                        <span className="text-xl font-bold text-white">
+                          {speaker.name
+                            .split(" ")
+                            .filter(
+                              (w) =>
+                                w[0] === w[0]?.toUpperCase() && w.length > 1,
+                            )
+                            .slice(0, 2)
+                            .map((w) => w[0])
+                            .join("")}
+                        </span>
+                      </div>
+                    )}
+                    <p className="mt-4 font-display text-base font-bold text-navy">
+                      {speaker.name}
+                    </p>
+                    <p className="mt-1 text-sm text-fg-secondary leading-snug">
+                      {speaker.designation}
+                    </p>
+                    {speaker.organizationLogo ? (
+                      <div className="mt-2 flex items-center gap-2">
+                        <img
+                          src={speaker.organizationLogo}
+                          alt={speaker.organization}
+                          className="h-5 w-auto object-contain"
+                        />
+                      </div>
+                    ) : (
+                      <p className="mt-0.5 text-sm font-medium text-fg-muted">
+                        {speaker.organization}
+                      </p>
+                    )}
+                    <span className="mt-3 inline-block rounded-full bg-navy/5 px-3 py-1 text-xs font-semibold text-navy">
+                      {speaker.track}
+                    </span>
+                  </div>
+                </ScaleIn>
+              ))}
+            </div>
+          </div>
+        </FadeIn>
+
+        {/* Partner Organizations */}
+        <FadeIn delay={0.18}>
+          <div className="mt-12">
+            <h3 className="font-display text-xl font-bold text-navy sm:text-2xl">
+              Partner Organizations
+            </h3>
+            <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {PARTNERS.map((partner, i) => (
                 <ScaleIn key={partner.name} delay={i * 0.04}>
-                  <div className="group flex items-start gap-4 rounded-xl border border-border bg-white p-5 card-hover h-full">
+                  <div className="group flex items-center gap-4 rounded-xl border border-border bg-white p-4 card-hover h-full">
                     <PartnerLogo
                       name={partner.name}
                       shortName={partner.shortName}
                       color={partner.color}
                       logoUrl={partner.logoUrl}
                     />
-                    <div className="min-w-0 flex-1">
-                      <div className="flex items-start justify-between gap-2">
-                        <p className="text-base font-semibold text-navy leading-snug">
-                          {partner.name}
-                        </p>
-                      </div>
-                      <div className="mt-2">
-                        <p className="text-sm text-fg-muted italic">
-                          Speaker: TBD
-                        </p>
-                      </div>
-                    </div>
+                    <p className="text-sm font-semibold text-navy leading-snug">
+                      {partner.name}
+                    </p>
                   </div>
                 </ScaleIn>
               ))}
