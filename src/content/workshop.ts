@@ -492,7 +492,7 @@ export const SPEAKERS: Speaker[] = [
     name: "Mr. Ravi Kumar Moka",
     designation: "Ship Surveyor-cum-Deputy Director General (Tech.) (Coastal)",
     organization: "Directorate General of Maritime Administration",
-    organizationLogo: "/logo-gmb.jpg",
+    organizationLogo: "/logo-gmu.png",
     track: "Track B — Legal",
     email: "ravi.k43@gov.in",
     photoUrl: "/dgs-ravi-kumar-moka.png",
