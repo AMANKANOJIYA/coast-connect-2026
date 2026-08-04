@@ -5,18 +5,18 @@ import { FadeIn, ScaleIn } from "@/components/motion";
 
 const PATRONS = [
   {
-    org: "Gujarat Maritime University (GMU), Gandhinagar, Gujarat",
-    role: "Chief Patron",
-    name: "Prof. (Dr.) S. Shanthakumar",
-    photoUrl: "/dr_S_Santhkumar.jpg",
-    logoUrl: "/logo-gmu.png",
-  },
-  {
     org: "Directorate General of Maritime Administration (DGMA)",
     role: "Chief Patron",
     name: "Shri Shyam Jagannathan, IAS",
     photoUrl: "/ias.jpeg",
     logoUrl: "/logo-india-emblem.svg",
+  },
+  {
+    org: "Gujarat Maritime University (GMU), Gandhinagar, Gujarat",
+    role: "Chief Patron",
+    name: "Prof. (Dr.) S. Shanthakumar",
+    photoUrl: "/dr_S_Santhkumar.jpg",
+    logoUrl: "/logo-gmu.png",
   },
   {
     org: "Dean, Academic Affairs, Gujarat Maritime University",
