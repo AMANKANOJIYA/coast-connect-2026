@@ -130,55 +130,89 @@ export default function Partners() {
             <h3 className="font-display text-xl font-bold text-navy sm:text-2xl">
               Speakers
             </h3>
-            <div className="mt-5 grid gap-5 sm:grid-cols-3">
-              {SPEAKERS.filter((s) => s.visible).map((speaker, i) => (
-                <ScaleIn key={speaker.name} delay={i * 0.06}>
-                  <div className="group flex flex-col items-center rounded-2xl border border-border bg-white p-6 card-hover h-full text-center">
-                    {speaker.photoUrl ? (
-                      <img
-                        src={speaker.photoUrl}
-                        alt={speaker.name}
-                        className="h-24 w-24 rounded-full object-cover ring-4 ring-navy/10 shadow-md"
-                      />
-                    ) : (
-                      <div className="flex h-24 w-24 items-center justify-center rounded-full bg-gradient-to-br from-navy to-navy-mid ring-4 ring-navy/10 shadow-md">
-                        <span className="text-xl font-bold text-white">
-                          {speaker.name
-                            .split(" ")
-                            .filter(
-                              (w) =>
-                                w[0] === w[0]?.toUpperCase() && w.length > 1,
-                            )
-                            .slice(0, 2)
-                            .map((w) => w[0])
-                            .join("")}
-                        </span>
-                      </div>
-                    )}
-                    <p className="mt-4 font-display text-base font-bold text-navy">
-                      {speaker.name}
-                    </p>
-                    <p className="mt-1 text-sm text-fg-secondary leading-snug">
-                      {speaker.designation}
-                    </p>
-                    {speaker.organizationLogo ? (
-                      <div className="mt-2 flex items-center gap-2">
-                        <img
-                          src={speaker.organizationLogo}
-                          alt={speaker.organization}
-                          className="h-5 w-auto object-contain"
-                        />
-                      </div>
-                    ) : (
-                      <p className="mt-0.5 text-sm font-medium text-fg-muted">
-                        {speaker.organization}
-                      </p>
-                    )}
-                    <span className="mt-3 inline-block rounded-full bg-navy/5 px-3 py-1 text-xs font-semibold text-navy">
-                      {speaker.track}
+            <div className="mt-6 space-y-10">
+              {Object.entries(
+                SPEAKERS.filter((s) => s.visible).reduce(
+                  (groups, speaker) => {
+                    const key = speaker.track;
+                    if (!groups[key]) groups[key] = [];
+                    groups[key].push(speaker);
+                    return groups;
+                  },
+                  {} as Record<string, typeof SPEAKERS>,
+                ),
+              ).map(([track, speakers]) => (
+                <div key={track}>
+                  <div className="flex items-center gap-3 mb-4">
+                    <span
+                      className="inline-flex h-8 w-8 items-center justify-center rounded-lg text-sm font-bold text-white"
+                      style={{
+                        backgroundColor:
+                          track.includes("Track A")
+                            ? "#0B2545"
+                            : track.includes("Track B")
+                              ? "#13395E"
+                              : track.includes("Track C")
+                                ? "#1B4D77"
+                                : "#236190",
+                      }}
+                    >
+                      {track.match(/Track ([A-D])/)?.[1]}
                     </span>
+                    <h4 className="font-display text-lg font-semibold text-navy">
+                      {track}
+                    </h4>
                   </div>
-                </ScaleIn>
+                  <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+                    {speakers.map((speaker, i) => (
+                      <ScaleIn key={speaker.name} delay={i * 0.06}>
+                        <div className="group flex flex-col items-center rounded-2xl border border-border bg-white p-6 card-hover h-full text-center">
+                          {speaker.photoUrl ? (
+                            <img
+                              src={speaker.photoUrl}
+                              alt={speaker.name}
+                              className="h-24 w-24 rounded-full object-cover ring-4 ring-navy/10 shadow-md"
+                            />
+                          ) : (
+                            <div className="flex h-24 w-24 items-center justify-center rounded-full bg-gradient-to-br from-navy to-navy-mid ring-4 ring-navy/10 shadow-md">
+                              <span className="text-xl font-bold text-white">
+                                {speaker.name
+                                  .split(" ")
+                                  .filter(
+                                    (w) =>
+                                      w[0] === w[0]?.toUpperCase() &&
+                                      w.length > 1,
+                                  )
+                                  .slice(0, 2)
+                                  .map((w) => w[0])
+                                  .join("")}
+                              </span>
+                            </div>
+                          )}
+                          <p className="mt-4 font-display text-base font-bold text-navy">
+                            {speaker.name}
+                          </p>
+                          <p className="mt-1 text-sm text-fg-secondary leading-snug">
+                            {speaker.designation}
+                          </p>
+                          {speaker.organizationLogo ? (
+                            <div className="mt-2 flex items-center gap-2">
+                              <img
+                                src={speaker.organizationLogo}
+                                alt={speaker.organization}
+                                className="h-5 w-auto object-contain"
+                              />
+                            </div>
+                          ) : (
+                            <p className="mt-0.5 text-sm font-medium text-fg-muted">
+                              {speaker.organization}
+                            </p>
+                          )}
+                        </div>
+                      </ScaleIn>
+                    ))}
+                  </div>
+                </div>
               ))}
             </div>
           </div>
