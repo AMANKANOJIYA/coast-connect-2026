@@ -547,7 +547,7 @@ export const SPEAKERS: Speaker[] = [
     photoUrl: "/deloitte-santosh-pathak.jpeg",
     visible: true,
   }, {
-    name: "Mr. Debjit Roy",
+    name: "Prof. Debjit Roy",
     designation: "Operations and Decision Sciences",
     organization: "Indian Institute of Management Ahmedabad",
     organizationLogo: "/logo-IIMA.svg",
