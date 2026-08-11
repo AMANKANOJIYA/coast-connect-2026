@@ -701,13 +701,37 @@ export const PROGRAMME_COORDINATORS: Coordinator[] = [
 
 export const WORKSHOP_COORDINATORS = {
   coordinators: [
-    {
-      name: "Dr. Abhay Singh",
-      institution: "Gujarat Maritime University, Gandhinagar",
-      initials: "AS",
-       photoUrl: "/abhay.jpeg",
-      gradientFrom: "#0B2545",
-      gradientTo: "#1B4D77",
+     {
+      name: "Dr. Dharmesh Raval",
+      institution: "Director (I/C) – School of Maritime Management (SMM)",
+      initials: "DR",
+      photoUrl: "/dharmesh-raval.jpeg",
+      gradientFrom: "#1B4D77",
+      gradientTo: "#236190",
+    },
+     {
+      name: "Dr. Chirag Patel",
+      institution: "Registrar (I/C)",
+      initials: "CP",
+      photoUrl: "/chirag-patel.jpeg",
+      gradientFrom: "#1B4D77",
+      gradientTo: "#236190",
+    },
+     {
+      name: "Dr. Mayuri Neve",
+      institution: "Assistant Professor",
+      initials: "MN",
+      photoUrl: "/mayuri-neve.jpeg",
+      gradientFrom: "#1B4D77",
+      gradientTo: "#236190",
+    },
+     {
+      name: "Ms. Shalini",
+      institution: "Assistant Professor",
+      initials: "MS",
+      photoUrl: "/shalini.jpeg",
+      gradientFrom: "#1B4D77",
+      gradientTo: "#236190",
     },
     {
       name: "Dr. Mahendra Shukla",
