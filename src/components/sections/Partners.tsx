@@ -195,18 +195,17 @@ export default function Partners() {
                           <p className="mt-1 text-sm text-fg-secondary leading-snug">
                             {speaker.designation}
                           </p>
-                          {speaker.organizationLogo ? (
-                            <div className="mt-2 flex items-center gap-2">
+                          <p className="mt-1 text-sm font-medium text-fg-muted">
+                            {speaker.organization}
+                          </p>
+                          {speaker.organizationLogo && (
+                            <div className="mt-2">
                               <img
                                 src={speaker.organizationLogo}
                                 alt={speaker.organization}
                                 className="h-5 w-auto object-contain"
                               />
                             </div>
-                          ) : (
-                            <p className="mt-0.5 text-sm font-medium text-fg-muted">
-                              {speaker.organization}
-                            </p>
                           )}
                         </div>
                       </ScaleIn>

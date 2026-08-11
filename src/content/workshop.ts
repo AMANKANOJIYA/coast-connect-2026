@@ -528,6 +528,15 @@ export const SPEAKERS: Speaker[] = [
     visible: true,
   },
   {
+    name: "Dr. Abhay Singh",
+    designation: "Director",
+    organization: "Gujarat Maritime University",
+    organizationLogo: "/logo-gmu.png",
+    track: "Track B — Legal",
+    photoUrl: "/abhay.jpeg",
+    visible: true,
+  },
+  {
     name: "Mr. Santosh Pathak",
     designation: "Partner, Digital Services",
     organization: "Deloitte India LLP",
@@ -544,6 +553,15 @@ export const SPEAKERS: Speaker[] = [
     track: "Track C — Technology",
     email: "debjit.roy@iima.ac.in",
     photoUrl: "/Debjit.jpg",
+    visible: true,
+  },
+  {
+    name: "Dr. Ashish Kumar",
+    designation: "Scientist",
+    organization: "CIFT, Veraval, Gujarat",
+    organizationLogo: "/logo-cifnet.png",
+    track: "Track D — Fisheries",
+    photoUrl: "/ashishkumar.jpg",
     visible: true,
   },
 ];
