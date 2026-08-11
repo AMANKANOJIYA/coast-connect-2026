@@ -547,6 +547,15 @@ export const SPEAKERS: Speaker[] = [
     visible: true,
   },
   {
+    name: "Mr Anil Devli",
+    designation: "CEO",
+    organization: "Indian National Shipowners' Association (INSA)",
+    organizationLogo: "/logo-insa.png",
+    track: "Track B — Legal",
+    photoUrl: "/Mr. Anil Devli.jpg",
+    visible: true,
+  },
+  {
     name: "Mr. Santosh Pathak",
     designation: "Partner, Digital Services",
     organization: "Deloitte India LLP",
