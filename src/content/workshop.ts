@@ -518,6 +518,16 @@ export const SPEAKERS: Speaker[] = [
     visible: true,
   },
   {
+    name: "Dr Vineet Tiwari",
+    designation: "Associate Professor",
+    organization: "Indian Institute of Information Technology, Allahabad",
+    organizationLogo: "/logo-iiit-allahabad.png",
+    track: "Track A — Management",
+    email: "ravikanth.yamarthy@lsc-india.com",
+    photoUrl: "/vineettiwari.jpg",
+    visible: true,
+  },
+  {
     name: "Mr. Ravi Kumar Moka",
     designation: "Ship Surveyor-cum-Deputy Director General (Tech.) (Coastal)",
     organization: "Directorate General of Maritime Administration",
@@ -529,7 +539,7 @@ export const SPEAKERS: Speaker[] = [
   },
   {
     name: "Dr. Abhay Singh",
-    designation: "Director",
+    designation: "Director (I/c) SMLPA",
     organization: "Gujarat Maritime University",
     organizationLogo: "/logo-gmu.png",
     track: "Track B — Legal",
