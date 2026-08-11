@@ -541,7 +541,7 @@ export const SPEAKERS: Speaker[] = [
     name: "Dr. Abhay Singh",
     designation: "Director (I/c) SMLPA",
     organization: "Gujarat Maritime University",
-    organizationLogo: "/logo-gmu.png",
+    organizationLogo: "/logo-gmb.jpg",
     track: "Track B — Legal",
     photoUrl: "/abhay.jpeg",
     visible: true,
