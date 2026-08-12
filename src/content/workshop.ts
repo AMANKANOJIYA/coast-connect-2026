@@ -204,7 +204,7 @@ export const SCHEDULE_DAY1: DaySchedule = {
       description:
         "Infrastructure gaps, berth availability, mechanisation, hinterland connectivity and the business case for PPP investment. CML presents logistics cost modelling for coastal-vs-road corridors.",
       speakers:
-        "Major Port Authority | Inland Waterways | IIT Gandhinagar | Logistics Industry Representative",
+        "Major Port Authority | Inland Waterways | Logistics Industry Representative",
     },
     {
       time: "13:15 – 14:00",
@@ -389,14 +389,6 @@ export const PARTNERS: Partner[] = [
     color: "#1B6E7A",
     logoUrl: "/logo-bobpigo.jpg",
     photoUrl: "/bobpigo-krishnan.png",
-  },
-  {
-    name: "Indian Institute of Technology Gandhinagar",
-    shortName: "IIT GN",
-    representative: "",
-    confirmed: false,
-    color: "#2E4057",
-    logoUrl: "/logo-iit-gandhinagar.png",
   },
   {
     name: "Indian Institute of Information Technology Gwalior",
@@ -662,7 +654,6 @@ export const STAKEHOLDERS: Stakeholder[] = [
     points: [
       "Act creates mandatory market for AIS, VMS, and digital documentation solutions",
       "Direct access to government and port stakeholders for solution co-development",
-      "IIT Gandhinagar collaborations offer R&D pipeline for validation",
     ],
   },
   {
