@@ -583,6 +583,15 @@ export const SPEAKERS: Speaker[] = [
     photoUrl: "/ashishkumar.jpg",
     visible: true,
   },
+  {
+    name: "Shri Deependra Singh Bisen",
+    designation: "Deputy Director General of Shipping",
+    organization: "Directorate General of Maritime Administration",
+    organizationLogo: "/logo-gmu.png",
+    track: "Track D — Fisheries",
+    photoUrl: "/deependra-singh-bisen.jpeg",
+    visible: true,
+  }
 ];
 
 export const STAKEHOLDERS: Stakeholder[] = [
