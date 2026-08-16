@@ -567,6 +567,15 @@ export const SPEAKERS: Speaker[] = [
     visible: true,
   },
   {
+    name: "Mr. Amal Joy",
+    designation: "Product Owner",
+    organization: "Maersk Training",
+    organizationLogo: "/logo-maersk.jpeg",
+    track: "Track C — Technology",
+    photoUrl: "/amal-joy.jpeg",
+    visible: true,
+  },
+  {
     name: "Dr. Ashish Kumar",
     designation: "Scientist",
     organization: "CIFT, Veraval, Gujarat",
@@ -583,7 +592,16 @@ export const SPEAKERS: Speaker[] = [
     track: "Track D — Fisheries",
     photoUrl: "/deependra-singh-bisen.jpeg",
     visible: true,
-  }
+  },
+  {
+    name: "Dr. P Krishnan",
+    designation: "Director",
+    organization: "BOBP-IGO",
+    organizationLogo: "/logo-bobp-igo.jpeg",
+    track: "Track D — Fisheries",
+    photoUrl: "/p-krishnan.jpeg",
+    visible: true,
+  },
 ];
 
 export const STAKEHOLDERS: Stakeholder[] = [
