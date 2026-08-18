@@ -155,107 +155,83 @@ export const TRACKS: Track[] = [
 
 export const SCHEDULE_DAY1: DaySchedule = {
   day: 1,
-  title: "Day 1 — Foundations, Maritime Law & Management",
+  title: "Day 1 — Management & Legal Tracks",
   subtitle:
-    "Legal framework | Policy landscape | Port management | Fisheries impact assessment",
+    "Inaugural ceremony | Track A: Logistics & Port Infrastructure | Track B: Multi-Regulatory Complexity",
   sessions: [
     {
-      time: "09:00 – 09:15",
-      track: "Registration",
-      title: "Registration & Welcome Tea",
-      description:
-        "Delegates collect materials, badges, and programme booklets.",
-      speakers: "",
-    },
-    {
-      time: "09:15 – 10:30",
+      time: "10:00 – 11:00",
       track: "Plenary",
       trackBadge: "Inaugural",
-      title:
-        "Inaugural Ceremony & Keynote: Coastal Shipping Act 2025 — A Paradigm Shift in Domestic Maritime Policy",
+      title: "Inaugural Ceremony",
       description:
-        "Lamp lighting. Welcome address by GMU Vice-Chancellor Prof. (Dr.) S. Shanthakumar. Keynote by senior DGMA representative. Context-setting: India's coastline has been revised to 11,098.81 km, it has 13 major ports, and there is an opportunity to shift 15–20% of surface freight to sea.",
+        "Welcome address, lamp lighting, keynote addresses by Chief Guest Shri Shyam Jagannathan (IAS, DGMA) and Provost Prof. (Dr.) S. Shanthakumar (GMU).",
       speakers:
-        "GMU Vice-Chancellor | DGMA (Guest of Honour) | Gujarat Maritime Board",
+        "Shri Shyam Jagannathan, IAS | Prof. (Dr.) S. Shanthakumar",
     },
     {
-      time: "10:30 – 11:45",
-      track: "Track B",
-      trackBadge: "B",
-      title:
-        "Session 1: Decoding the Coastal Shipping Act 2025 — Provisions, Repeals & Compliance Architecture",
-      description:
-        "Clause-by-clause walkthrough: vessel classification, cabotage provisions, licensing hierarchy, coastal zone definitions, and repeal of earlier ordinances. Focus on enforcement mechanisms, penalties, and transitional provisions.",
-      speakers: "DGMA | GMU",
-    },
-    {
-      time: "11:45 – 12:00",
-      track: "Break",
-      title: "Tea Break & Networking",
-      description: "",
-      speakers: "",
-    },
-    {
-      time: "12:00 – 13:15",
+      time: "11:00 – 12:00",
       track: "Track A",
       trackBadge: "A",
       title:
-        "Session 2: Port Readiness & Supply-Chain Integration — Are India's Ports Ready?",
+        "Track A — Presentation: Logistics Cost Crisis & Port Infrastructure",
       description:
-        "Infrastructure gaps, berth availability, mechanisation, hinterland connectivity and the business case for PPP investment. CML presents logistics cost modelling for coastal-vs-road corridors.",
+        "Presentations on port readiness, infrastructure requirements, PPP models, supply-chain integration, and human resource strategy for coastal shipping.",
       speakers:
-        "Major Port Authority | Inland Waterways | Logistics Industry Representative",
+        "Mr. Ravi Kumar Moka (DGMA) | Mr. Ravikanth Yamarthy (LSC)",
     },
     {
-      time: "13:15 – 14:00",
-      track: "Break",
-      title: "Lunch Break",
-      description: "",
-      speakers: "",
-    },
-    {
-      time: "14:00 – 15:15",
-      track: "Track D",
-      trackBadge: "D",
-      title:
-        "Session 3: Fisheries at the Crossroads — Impact Assessment on Coastal Fishing Communities",
-      description:
-        "CIFNET presents an analysis of how new registration norms apply to 4.2 million artisanal fishers (most under 20 GT). BOBP-IGO presents transboundary implications for Bay of Bengal fishers.",
-      speakers:
-        "CIFNET Director | BOBP-IGO Programme | National Fisheries Development Board | Fisher Community Representative",
-    },
-    {
-      time: "15:15 – 16:30",
-      track: "Track B",
-      trackBadge: "B",
-      title:
-        "Session 4: Panel Discussion — Cabotage, Foreign Vessels & India's Competitive Position",
-      description:
-        "Panel debates whether protecting Indian-flag vessels at higher freight rates harms exporters and what UNCLOS/bilateral obligations require.",
-      speakers:
-        "FIEO / Exporter Representative | Indian National Shipowners' Association | GMU | IMO Correspondent India",
-    },
-    {
-      time: "16:30 – 16:45",
+      time: "12:00 – 12:15",
       track: "Break",
       title: "Tea Break",
       description: "",
       speakers: "",
     },
     {
-      time: "16:45 – 17:45",
-      track: "Plenary",
-      trackBadge: "All",
-      title: "Cross-Track Synthesis: Day 1 Findings & Open Q&A",
+      time: "12:15 – 13:15",
+      track: "Track A",
+      trackBadge: "A",
+      title:
+        "Track A — Panel Discussion: Logistics Cost Crisis & Port Infrastructure",
       description:
-        "Rapporteurs from each track summarise key findings. Open floor discussion identifying consensus and tension across management, legal, and fisheries perspectives. Working groups formed for Day 2 breakout sessions.",
-      speakers: "All Track Rapporteurs | Open Q&A — All Delegates",
+        "Panel discussion on operational implementation, commercial frameworks, multimodal connectivity, and industry readiness for coastal shipping.",
+      speakers:
+        "Mr. Vishal Gupta (Deloitte) | Mr. Ravikanth Yamarthy — Moderator (LSC) | Shri. Sandesh Shrivastava (DFCC) | Mr. Upendra Rao Kollu (Voyants) | Dr. Vineet Tiwari (IIIT Allahabad)",
     },
     {
-      time: "19:00 – 21:00",
-      track: "Evening",
-      title: "Networking Dinner",
-      description: "Hosted by Gujarat Maritime University.",
+      time: "13:15 – 14:15",
+      track: "Break",
+      title: "Lunch Break",
+      description: "",
+      speakers: "",
+    },
+    {
+      time: "14:15 – 15:15",
+      track: "Track B",
+      trackBadge: "B",
+      title:
+        "Track B — Presentation: Multi-Regulatory Complexity",
+      description:
+        "Presentations on statutory provisions, cabotage rules, vessel registration, coastal zone regulations, dispute resolution, and alignment with UNCLOS and IMO conventions.",
+      speakers:
+        "Dr. Ashish Kumar Jha / Dr. Nikita Gopal (CIFT) | Mr. Deependra Singh Bisen (DGMA) | Mr. Anil Devli (INSA)",
+    },
+    {
+      time: "15:15 – 16:15",
+      track: "Track B",
+      trackBadge: "B",
+      title:
+        "Track B — Panel Discussion: Multi-Regulatory Complexity",
+      description:
+        "Panel discussion on enforcement, governance, legal frameworks, and international maritime law alignment.",
+      speakers:
+        "Mr. Ravi Kumar Moka — Moderator (DGMA) | Dr. Abhay Singh (GMU) | Mr. Anil Devli (INSA) | Ms. Rehana Dhawade (DGMA)",
+    },
+    {
+      time: "16:15 – 16:30",
+      track: "Break",
+      title: "Tea Break",
+      description: "",
       speakers: "",
     },
   ],
@@ -263,100 +239,91 @@ export const SCHEDULE_DAY1: DaySchedule = {
 
 export const SCHEDULE_DAY2: DaySchedule = {
   day: 2,
-  title: "Day 2 — Technology, Innovation & Stakeholder Action",
+  title: "Day 2 — Fisheries & Technology Tracks",
   subtitle:
-    "Digital maritime systems | AI / IoT | Fisheries integration | Policy recommendations",
+    "Track D: Fisheries & Livelihood | SETU Panel | Track C: Digital Infrastructure | Vote of Thanks",
   sessions: [
     {
-      time: "09:00 – 09:15",
+      time: "10:00 – 10:15",
       track: "Plenary",
-      title: "Recap of Day 1 & Overview of Day 2 Agenda",
+      title: "Recap of Day 1",
       description:
-        "Summary of deliberations. Introduction to technology track and breakout working group format.",
-      speakers: "",
+        "Summary of Day 1 deliberations and overview of Day 2 agenda.",
+      speakers: "Ms. Arundhati",
     },
     {
-      time: "09:15 – 10:30",
-      track: "Track C",
-      trackBadge: "C",
+      time: "10:15 – 11:00",
+      track: "Track D",
+      trackBadge: "D",
       title:
-        "Session 5: Digital Nervous System for Coastal Shipping — AIS, VMS, Port Community Systems & National Maritime Data Hub",
+        "Track D — Presentation: Fisheries & Livelihood at Stake",
       description:
-        "IITs present a National Coastal Vessel Monitoring Architecture integrating AIS, ISRO RISAT data, and port entry systems. IITs demonstrate a prototype Port Community System with blockchain-based Act-of-lading.",
+        "Presentations on sea-lane conflicts, registration of traditional craft, access to fishing grounds, fisher safety standards, and BOBP's regional framework.",
       speakers:
-        "IITs AIS Architecture | IITs Blockchain PoC | NIC Maritime Division",
+        "Dr. P. Krishnan (BOBP-IGO) | Dr. Ashish Kumar Jha / Dr. Nikita Gopal — Moderator (CIFT)",
     },
     {
-      time: "10:30 – 10:45",
+      time: "11:00 – 12:15",
+      track: "Track D",
+      trackBadge: "D",
+      title:
+        "Track D — Panel Discussion: Fisheries & Livelihood at Stake",
+      description:
+        "Panel discussion on the direct and indirect impact on India's 4.2 million marine fishers, safety standards, and regional frameworks.",
+      speakers:
+        "Dr. Ashish Kumar Jha / Dr. Nikita Gopal — Moderator (CIFT) | Shri Deependra Singh Bisen (DGMA) | Dr. P. Krishnan (BOBP-IGO) | Dr. Mukesh (SETU)",
+    },
+    {
+      time: "12:15 – 12:30",
       track: "Break",
       title: "Tea Break",
       description: "",
       speakers: "",
     },
     {
-      time: "10:45 – 12:00",
-      track: "Track C",
-      trackBadge: "C",
-      title:
-        "Session 6: AI, IoT & Smart Ports — Operationalising the Act's Monitoring Mandate",
+      time: "12:30 – 13:15",
+      track: "Plenary",
+      trackBadge: "Panel",
+      title: "Panel Discussion — SETU",
       description:
-        "IITs present low-cost IoT transponder solutions for sub-500GT vessels. IITs demonstrate AI-based anomaly detection for unauthorised coastal vessel activity. Roundtable on cybersecurity threats to maritime digital infrastructure.",
-      speakers: "IITs | Indian Coast Guard Technology | Cybersecurity",
+        "Special panel discussion with SETU (Society for Empowerment & Trade Upgradation) on grassroots coastal community upliftment and inclusive policy reform.",
+      speakers: "SETU Representative",
     },
     {
-      time: "12:00 – 13:00",
-      track: "Track D",
-      trackBadge: "D",
-      title:
-        "Session 7: CIFNET & BOBP Roundtable — Skilling Fishers for the Coastal Shipping Era",
-      description:
-        "CIFNET presents its revised curriculum. BOBP-IGO shares the Bay of Bengal Regional Safety Agreement and how it interacts with India's new domestic law. Discussion on fish landing centres as multi-modal coastal nodes.",
-      speakers:
-        "CIFNET Director-General | BOBP-IGO Regional Programme Lead | Ministry of Fisheries Representative | State Fisheries Department",
-    },
-    {
-      time: "13:00 – 14:00",
+      time: "13:15 – 14:15",
       track: "Break",
       title: "Lunch Break",
       description: "",
       speakers: "",
     },
     {
-      time: "14:00 – 15:30",
-      track: "Plenary",
-      trackBadge: "All",
+      time: "14:30 – 15:00",
+      track: "Track C",
+      trackBadge: "C",
       title:
-        "Session 8: Breakout Working Groups — Drafting Stakeholder Recommendations",
+        "Track C — Presentation: Digital Infrastructure Gap",
       description:
-        "Four cross-functional working groups prepare briefs outlining 5-point recommendations. Groups mix industry, academia, government, and community voices.",
+        "Presentation on AIS/VMS integration, port community systems, cybersecurity, AI-assisted route optimisation, and smart surveillance for national security compliance.",
+      speakers: "Prof. Debjit Roy (IIM Ahmedabad)",
+    },
+    {
+      time: "15:00 – 16:15",
+      track: "Track C",
+      trackBadge: "C",
+      title:
+        "Track C — Panel Discussion: Digital Infrastructure Gap",
+      description:
+        "Panel discussion on digital infrastructure to operationalise the Coastal Shipping Act — real-time vessel monitoring, e-documentation, cybersecurity, and AI-driven optimisation.",
       speakers:
-        "WG-1: Legal Reforms & Implementation Rules | WG-2: Port Infrastructure & PPP | WG-3: Technology Standards & Digital Infrastructure | WG-4: Fisheries & Community Safeguards",
+        "Mr. Santosh Pathak (Deloitte) | Prof. Debjit Roy — Moderator (IIM Ahmedabad) | Mr. Amal Joy (Maersk Training) | Mr. Ravikant Yamarthy (LSC)",
     },
     {
-      time: "15:30 – 16:30",
-      track: "Plenary",
-      trackBadge: "All",
-      title:
-        "Session 9: Working Group Presentations & Integrated Policy Brief Discussion",
-      description:
-        "Each working group presents its 5-point recommendations. Plenary consolidates into a joint policy brief to be submitted to MoPSW, DGMA, and Ministry of Fisheries.",
-      speakers: "",
-    },
-    {
-      time: "16:30 – 16:45",
-      track: "Break",
-      title: "Tea Break",
-      description: "",
-      speakers: "",
-    },
-    {
-      time: "16:45 – 17:30",
+      time: "16:15 – 16:30",
       track: "Valedictory",
-      title: "Valedictory Ceremony — Policy Brief Adoption",
+      title: "Vote of Thanks",
       description:
-        "Formal adoption of the Workshop Policy Brief. Certificate distribution. Vote of thanks. Formal close.",
-      speakers:
-        "GMU Vice-Chancellor | DGMA Representative | All Partner Institution Heads",
+        "Closing remarks, certificate distribution, and formal close of Coast Connect Workshop 2026.",
+      speakers: "",
     },
   ],
 };
