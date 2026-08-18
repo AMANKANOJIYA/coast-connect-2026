@@ -515,6 +515,15 @@ export const SPEAKERS: Speaker[] = [
     visible: true,
   },
   {
+    name: "Rehana Dhawade",
+    designation: "Legal Consultant",
+    organization: "Director General of Maritime Administration",
+    organizationLogo: "/logo-gmu.png",
+    track: "Track B — Legal",
+    photoUrl: "/rehanadhawade.jpeg",
+    visible: true,
+  },
+  {
     name: "Mr. Santosh Pathak",
     designation: "Partner, Digital Services",
     organization: "Deloitte India LLP",
