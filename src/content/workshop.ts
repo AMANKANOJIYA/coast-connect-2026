@@ -552,6 +552,14 @@ export const SPEAKERS: Speaker[] = [
     visible: true,
   },
   {
+    name: "Srinivas Muddu",
+    designation: "Director, Technology Portfolio Management, Data Analytics & Computational Intelligence",
+    organization: "Lowe's India",
+    track: "Track C — Technology",
+    photoUrl: "/srinivas-muddu.jpeg",
+    visible: true,
+  },
+  {
     name: "Dr. Ashish Kumar",
     designation: "Scientist",
     organization: "CIFT, Veraval, Gujarat",
