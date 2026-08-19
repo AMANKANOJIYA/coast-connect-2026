@@ -467,7 +467,7 @@ export const SPEAKERS: Speaker[] = [
     visible: true,
   },
   {
-    name: "Mr. Girish Chand Gandhi",
+    name: "Mr. Girish Chandra Gandhi",
     designation: "Vice President",
     organization: "Infinite Civil Solutions P Ltd Ahmedabad",
     organizationLogo: "/logo-infinite-civil-solutions.jpeg",
