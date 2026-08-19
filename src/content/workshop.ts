@@ -196,7 +196,7 @@ export const SCHEDULE_DAY1: DaySchedule = {
       description:
         "Panel discussion on operational implementation, commercial frameworks, multimodal connectivity, and industry readiness for coastal shipping.",
       speakers:
-        "Mr. Ravikanth Yamarthy — Moderator (LSC) | Mr. Vishal Gupta (Deloitte) | Shri. Sandesh Shrivastava (DFCC) | Mr. Upendra Rao Kollu (Voyants) | Dr. Vineet Tiwari (IIIT Allahabad)",
+        "Mr. Ravikanth Yamarthy — Moderator (LSC) | Mr. Vishal Gupta (Deloitte) | Shri. Sandesh Shrivastava (DFCC) | Mr. Girish Chandra Gandhi (Infinite Civil Solutions) | Dr. Vineet Tiwari (IIIT Allahabad)",
     },
     {
       time: "13:15 – 14:15",
