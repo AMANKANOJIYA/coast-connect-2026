@@ -467,13 +467,12 @@ export const SPEAKERS: Speaker[] = [
     visible: true,
   },
   {
-    name: "Mr. Upendra Rao Kollu",
-    designation: "Managing Director",
-    organization: "Voyants",
-    organizationLogo: "/logo-voyants.jpeg",
+    name: "Mr. Girish Chand Gandhi",
+    designation: "Vice President",
+    organization: "Infinite Civil Solutions P Ltd Ahmedabad",
+    organizationLogo: "/logo-infinite-civil-solutions.jpeg",
     track: "Track A — Management",
-    email: "ravikanth.yamarthy@lsc-india.com",
-    photoUrl: "/Upendra.jpeg",
+    photoUrl: "/girish-gandhi.jpeg",
     visible: true,
   },
   {
