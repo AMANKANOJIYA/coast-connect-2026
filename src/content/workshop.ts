@@ -196,7 +196,7 @@ export const SCHEDULE_DAY1: DaySchedule = {
       description:
         "Panel discussion on operational implementation, commercial frameworks, multimodal connectivity, and industry readiness for coastal shipping.",
       speakers:
-        "Mr. Vishal Gupta (Deloitte) | Mr. Ravikanth Yamarthy — Moderator (LSC) | Shri. Sandesh Shrivastava (DFCC) | Mr. Upendra Rao Kollu (Voyants) | Dr. Vineet Tiwari (IIIT Allahabad)",
+        "Mr. Ravikanth Yamarthy — Moderator (LSC) | Mr. Vishal Gupta (Deloitte) | Shri. Sandesh Shrivastava (DFCC) | Mr. Upendra Rao Kollu (Voyants) | Dr. Vineet Tiwari (IIIT Allahabad)",
     },
     {
       time: "13:15 – 14:15",
@@ -214,7 +214,7 @@ export const SCHEDULE_DAY1: DaySchedule = {
       description:
         "Presentations on statutory provisions, cabotage rules, vessel registration, coastal zone regulations, dispute resolution, and alignment with UNCLOS and IMO conventions.",
       speakers:
-        "Dr. Ashish Kumar Jha / Dr. Nikita Gopal (CIFT) | Mr. Deependra Singh Bisen (DGMA) | Mr. Anil Devli (INSA)",
+        "Mr. Anil Devli (INSA) | Mr. Deependra Singh Bisen (DGMA)",
     },
     {
       time: "15:15 – 16:15",
@@ -225,7 +225,7 @@ export const SCHEDULE_DAY1: DaySchedule = {
       description:
         "Panel discussion on enforcement, governance, legal frameworks, and international maritime law alignment.",
       speakers:
-        "Mr. Ravi Kumar Moka — Moderator (DGMA) | Dr. Abhay Singh (GMU) | Mr. Anil Devli (INSA) | Ms. Rehana Dhawade (DGMA)",
+        "Mr. Anil Devli — Moderator (INSA) | Mr. Ravi Kumar Moka (DGMA) | Dr. Ashish Kumar Jha / Dr. Nikita Gopal (CIFT) | Dr. Abhay Singh (GMU) | Ms. Rehana Dhawade (DGMA)",
     },
     {
       time: "16:15 – 16:30",
@@ -249,7 +249,7 @@ export const SCHEDULE_DAY2: DaySchedule = {
       title: "Recap of Day 1",
       description:
         "Summary of Day 1 deliberations and overview of Day 2 agenda.",
-      speakers: "Ms. Arundhati",
+      speakers: "Ms. Arundhati, Legal Consultant, DGMA",
     },
     {
       time: "10:15 – 11:00",
@@ -271,7 +271,7 @@ export const SCHEDULE_DAY2: DaySchedule = {
       description:
         "Panel discussion on the direct and indirect impact on India's 4.2 million marine fishers, safety standards, and regional frameworks.",
       speakers:
-        "Dr. Ashish Kumar Jha / Dr. Nikita Gopal — Moderator (CIFT) | Shri Deependra Singh Bisen (DGMA) | Dr. P. Krishnan (BOBP-IGO) | Dr. Mukesh (SETU)",
+        "Dr. Ashish Kumar Jha / Dr. Nikita Gopal — Moderator (CIFT) | Shri Deependra Singh Bisen (DGMA) | Dr. P. Krishnan (BOBP-IGO) | Dr. Mukesh Lakum (SETU)",
     },
     {
       time: "12:15 – 12:30",
@@ -287,7 +287,7 @@ export const SCHEDULE_DAY2: DaySchedule = {
       title: "Panel Discussion — SETU",
       description:
         "Special panel discussion with SETU (Society for Empowerment & Trade Upgradation) on grassroots coastal community upliftment and inclusive policy reform.",
-      speakers: "SETU Representative",
+      speakers: "SETU Representative (Coastal Community Representative)",
     },
     {
       time: "13:15 – 14:15",
@@ -315,7 +315,7 @@ export const SCHEDULE_DAY2: DaySchedule = {
       description:
         "Panel discussion on digital infrastructure to operationalise the Coastal Shipping Act — real-time vessel monitoring, e-documentation, cybersecurity, and AI-driven optimisation.",
       speakers:
-        "Mr. Santosh Pathak (Deloitte) | Prof. Debjit Roy — Moderator (IIM Ahmedabad) | Mr. Amal Joy (Maersk Training) | Mr. Ravikant Yamarthy (LSC)",
+        "Prof. Debjit Roy — Moderator (IIM Ahmedabad) | Ms. Srishti Gupta, IAS (Government of India) | Mr. Srinivas Muddu (Lowe's India) | Mr. Santosh Pathak (Deloitte) | Mr. Amal Joy (Maersk Training)",
     },
     {
       time: "16:15 – 16:30",
@@ -552,11 +552,20 @@ export const SPEAKERS: Speaker[] = [
     visible: true,
   },
   {
-    name: "Srinivas Muddu",
-    designation: "Director, Technology Portfolio Management, Data Analytics & Computational Intelligence",
+    name: "Mr. Srinivas Muddu",
+    designation: "Director, Data Analytics & Computational Intelligence",
     organization: "Lowe's India",
     track: "Track C — Technology",
     photoUrl: "/srinivas-muddu.jpeg",
+    visible: true,
+  },
+  {
+    name: "Ms. Srishti Gupta",
+    designation: "IAS",
+    organization: "Government of India",
+    organizationLogo: "/logo-govt-india.png",
+    track: "Track C — Technology",
+    photoUrl: "/Srishti-gupta.jpeg",
     visible: true,
   },
   {
@@ -570,9 +579,9 @@ export const SPEAKERS: Speaker[] = [
   },
   {
     name: "Shri Deependra Singh Bisen",
-    designation: "Deputy Director General of Shipping",
+    designation: "Deputy Director",
     organization: "Directorate General of Maritime Administration",
-    organizationLogo: "/logo-gmu.png",
+    organizationLogo: "/logo-gmb.jpg",
     track: "Track D — Fisheries",
     photoUrl: "/deependra-singh-bisen.jpeg",
     visible: true,
@@ -585,7 +594,7 @@ export const SPEAKERS: Speaker[] = [
     track: "Track D — Fisheries",
     photoUrl: "/p-krishnan.jpeg",
     visible: true,
-  },
+  }
 ];
 
 export const STAKEHOLDERS: Stakeholder[] = [
