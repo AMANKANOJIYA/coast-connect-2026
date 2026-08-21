@@ -580,7 +580,7 @@ export const SPEAKERS: Speaker[] = [
     name: "Shri Deependra Singh Bisen",
     designation: "Deputy Director",
     organization: "Directorate General of Maritime Administration",
-    organizationLogo: "/logo-gmb.jpg",
+    organizationLogo: "/logo-gmu.png",
     track: "Track D — Fisheries",
     photoUrl: "/deependra-singh-bisen.jpeg",
     visible: true,
