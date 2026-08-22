@@ -3,8 +3,6 @@
 import React, { useState, useEffect } from "react";
 import Link from "next/link";
 import { Menu, X } from "lucide-react";
-import { Button } from "@/components/ui/button";
-import { WORKSHOP } from "@/content/workshop";
 import { cn } from "@/lib/utils";
 
 const NAV_ITEMS = [
@@ -13,7 +11,6 @@ const NAV_ITEMS = [
   { label: "Schedule", href: "/schedule" },
   { label: "Partners", href: "/#partners" },
   { label: "Contact", href: "/#contact" },
-  { label: "Register", href: "/register" },
 ];
 
 export default function Header() {
@@ -83,11 +80,6 @@ export default function Header() {
                 {item.label}
               </Link>
             ))}
-            <div className="pt-2">
-              <Button variant="gold" size="sm" asChild className="w-full">
-                <a href={WORKSHOP.registrationUrl}>Register</a>
-              </Button>
-            </div>
           </nav>
         </div>
       )}

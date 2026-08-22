@@ -61,6 +61,9 @@ export default function RootLayout({
         <link rel="icon" href="/favicon.ico" sizes="any" />
       </head>
       <body className="flex min-h-full flex-col antialiased">
+        <div className="bg-red-600 text-white text-center text-sm font-semibold py-2 px-4">
+          Registration for Coast Connect Workshop 2026 is now closed. Thank you for your interest!
+        </div>
         <Header />
         <main className="flex-1">{children}</main>
         <Footer />

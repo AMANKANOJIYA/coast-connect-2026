@@ -86,15 +86,21 @@ export default function Hero() {
             </StaggerItem>
 
             <StaggerItem>
-              <div className="mt-8 flex flex-wrap gap-4">
+              <div className="mt-6 inline-flex items-center gap-2 rounded-xl border-2 border-red-200 bg-red-50 px-5 py-3">
+                <span className="flex h-6 w-6 items-center justify-center rounded-full bg-red-500">
+                  <svg className="h-3.5 w-3.5 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={3}><path strokeLinecap="round" strokeLinejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
+                </span>
+                <span className="text-base font-bold text-red-700">Registration is Closed</span>
+              </div>
+            </StaggerItem>
+
+            <StaggerItem>
+              <div className="mt-4 flex flex-wrap gap-4">
                 <Button variant="gold" size="lg" asChild>
-                  <a href={WORKSHOP.registrationUrl} className="gap-2">
-                    Register Now
+                  <a href="/schedule" className="gap-2">
+                    View Schedule
                     <ArrowRight className="h-4 w-4" />
                   </a>
-                </Button>
-                <Button variant="outline" size="lg" asChild>
-                  <a href="/schedule">View Schedule</a>
                 </Button>
               </div>
             </StaggerItem>

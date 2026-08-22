@@ -4,7 +4,6 @@ import React from "react";
 import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 import { Tabs, TabsList, TabsTrigger, TabsContent } from "@/components/ui/tabs";
-import { Button } from "@/components/ui/button";
 import { FadeIn } from "@/components/motion";
 import ScheduleView from "@/components/sections/ScheduleView";
 import { SCHEDULE_DAY1, SCHEDULE_DAY2, WORKSHOP } from "@/content/workshop";
@@ -31,9 +30,9 @@ export default function SchedulePage() {
           </p>
 
           <div className="mt-4">
-            <Button variant="gold" size="sm" asChild>
-              <a href={WORKSHOP.registrationUrl}>Register Now</a>
-            </Button>
+            <span className="inline-flex items-center rounded-full bg-red-50 px-3 py-1 text-sm font-medium text-red-700">
+              Registration Closed
+            </span>
           </div>
         </FadeIn>
 
